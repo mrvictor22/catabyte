@@ -36,7 +36,7 @@ from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 HOME = os.path.expanduser("~")
 DATA_DIR = os.environ.get("CATABYTE_HOME", os.path.join(HOME, ".catabyte"))
 APP_DIR = os.path.dirname(os.path.abspath(__file__))

@@ -12,6 +12,8 @@ echo "Compilando…"
 swiftc -O -swift-version 5 menubar.swift -o "$APP/Contents/MacOS/Catabyte"
 cp Info.plist "$APP/Contents/"
 cp catabyte.py dashboard.html "$APP/Contents/Resources/"
+iconutil -c icns assets/brand/catabyte.iconset -o "$APP/Contents/Resources/Catabyte.icns"
+cp assets/brand/menubar.png assets/brand/menubar@2x.png "$APP/Contents/Resources/"
 
 # bash install.sh --zip → solo arma el .zip del release (firma ad-hoc, sin instalar)
 if [ "$1" = "--zip" ]; then

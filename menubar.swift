@@ -37,6 +37,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, UNUserNotificationCent
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
+        if let img = Bundle.main.image(forResource: "menubar") {  // plantilla: macOS la tiñe claro/oscuro
+            img.isTemplate = true
+            img.size = NSSize(width: 18, height: 18)
+            item.button?.image = img
+            item.button?.imagePosition = .imageLeading
+        }
         let menu = NSMenu()
         infoItem.isEnabled = false
         menu.addItem(infoItem)

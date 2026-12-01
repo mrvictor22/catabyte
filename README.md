@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-oscuro.svg">
+    <img src="assets/brand/logo-claro.svg" alt="Catabyte" width="420">
+  </picture>
+</p>
+
 # Catabyte
 
 Monitor de disco para macOS, pensado para quien programa con agentes de IA. Mide, avisa y explica qué llena el disco; **solo borra lo que vos aprobás, ítem por ítem**. El disco se ve como un plano catastral: cada carpeta es un lote que podés marcar para liberar.
@@ -92,6 +99,10 @@ Sin esos permisos todo funciona, pero las carpetas que no se pueden leer se suma
 - Mide el espacio libre cada 5 min (instantáneo) y hace el escaneo completo cada 6 h con prioridad baja de CPU y disco.
 - Los tamaños son espacio real en disco (bloques), así que archivos dispersos como `Docker.raw` cuentan por lo que de verdad ocupan.
 - El panel solo escucha en `127.0.0.1`.
+
+## Logo
+
+Un plano catastral de 8 lotes (8 lotes = 1 byte) con el lote aprobado rayado y numerado, igual que en el panel. Original en Affinity: `assets/brand/catabyte.af`; la tipografía es JetBrains Mono Bold (OFL).
 
 ## Licencia
 
