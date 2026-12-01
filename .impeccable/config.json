@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "dashboard.html"
+        ],
+        "createdAt": "2026-11-30T04:46:59.072Z",
+        "reason": "Dirección elegida por el usuario (Plano catastral, ronda del 29-nov-2026): el rayado diagonal es el estado 'aprobado para liberar' de un lote, no decoración; solo aparece sobre lo aprobado"
+      }
+    ]
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:19:24+00:00",
+  "title": "Design System: Catabyte",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel de agrimensura",
+        "canonical": "#eef0ea",
+        "tonalRamp": [
+          "#3c3c3a",
+          "#6b6c69",
+          "#9b9c98",
+          "#caccc7",
+          "#f1f3ee",
+          "#f6f7f3",
+          "#fafaf9",
+          "#fdfefd"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Hoja",
+        "canonical": "#f7f8f4",
+        "tonalRamp": [
+          "#3e3e3d",
+          "#6f706e",
+          "#a1a19f",
+          "#d2d3cf",
+          "#f9f9f6",
+          "#fbfbf9",
+          "#fdfdfc",
+          "#fefefe"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Hoja 2",
+        "canonical": "#e3e6dd",
+        "tonalRamp": [
+          "#393a37",
+          "#666763",
+          "#949690",
+          "#c1c4bc",
+          "#e9ebe4",
+          "#f0f1ec",
+          "#f7f8f5",
+          "#fcfcfc"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Línea fina",
+        "canonical": "#c9cec4",
+        "tonalRamp": [
+          "#323431",
+          "#5a5d58",
+          "#83867f",
+          "#abafa7",
+          "#d4d8d0",
+          "#e1e4df",
+          "#eff0ed",
+          "#fafaf9"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Tinta de deslinde",
+        "canonical": "#1d2b36",
+        "tonalRamp": [
+          "#070b0e",
+          "#0d1318",
+          "#131c23",
+          "#19252e",
+          "#4a555e",
+          "#838a90",
+          "#bbbfc3",
+          "#e8eaeb"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Tinta 2",
+        "canonical": "#4f5d67",
+        "tonalRamp": [
+          "#14171a",
+          "#242a2e",
+          "#333c43",
+          "#434f58",
+          "#727d85",
+          "#9ea6ab",
+          "#caced1",
+          "#edeff0"
+        ]
+      },
+      "on-head-2": {
+        "role": "neutral",
+        "displayName": "Tinta suave sobre cabecera",
+        "canonical": "#a9b8c2",
+        "tonalRamp": [
+          "#2a2e30",
+          "#4c5357",
+          "#6e787e",
+          "#909ca5",
+          "#bac6ce",
+          "#d0d8dd",
+          "#e5eaed",
+          "#f6f8f9"
+        ]
+      },
+      "crit": {
+        "role": "tertiary",
+        "displayName": "Rojo de alerta",
+        "canonical": "#c62d1f",
+        "tonalRamp": [
+          "#320b08",
+          "#59140e",
+          "#811d14",
+          "#a8261a",
+          "#d1574c",
+          "#e08c84",
+          "#eec0bc",
+          "#f9eae9"
+        ]
+      },
+      "warn": {
+        "role": "tertiary",
+        "displayName": "Amarillo de aviso",
+        "canonical": "#f2d16b",
+        "tonalRamp": [
+          "#3c341b",
+          "#6d5e30",
+          "#9d8846",
+          "#ceb25b",
+          "#f5da89",
+          "#f8e6ae",
+          "#fbf1d3",
+          "#fefaf0"
+        ]
+      },
+      "good": {
+        "role": "tertiary",
+        "displayName": "Verde de bien",
+        "canonical": "#2e7d32",
+        "tonalRamp": [
+          "#0c1f0c",
+          "#153816",
+          "#1e5120",
+          "#276a2a",
+          "#58975b",
+          "#8cb88e",
+          "#c0d8c2",
+          "#eaf2ea"
+        ]
+      },
+      "grow": {
+        "role": "tertiary",
+        "displayName": "Crece",
+        "canonical": "#b8402f",
+        "tonalRamp": [
+          "#2e100c",
+          "#531d15",
+          "#782a1f",
+          "#9c3628",
+          "#c66659",
+          "#d8968d",
+          "#eac6c1",
+          "#f8ecea"
+        ]
+      },
+      "shrink": {
+        "role": "tertiary",
+        "displayName": "Achica",
+        "canonical": "#2f6aa8",
+        "tonalRamp": [
+          "#0c1a2a",
+          "#15304c",
+          "#1f456d",
+          "#285a8f",
+          "#5988b9",
+          "#8dadcf",
+          "#c1d2e5",
+          "#eaf0f6"
+        ]
+      },
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Foco",
+        "canonical": "#2f6aa8",
+        "tonalRamp": [
+          "#0c1a2a",
+          "#15304c",
+          "#1f456d",
+          "#285a8f",
+          "#5988b9",
+          "#8dadcf",
+          "#c1d2e5",
+          "#eaf0f6"
+        ]
+      },
+      "c0": {
+        "role": "secondary",
+        "displayName": "Claude y agentes IA",
+        "canonical": "#7fb069",
+        "tonalRamp": [
+          "#202c1a",
+          "#394f2f",
+          "#537244",
+          "#6c9659",
+          "#99c087",
+          "#b9d4ac",
+          "#d9e7d2",
+          "#f2f7f0"
+        ]
+      },
+      "c1": {
+        "role": "secondary",
+        "displayName": "Proyectos",
+        "canonical": "#d98f7a",
+        "tonalRamp": [
+          "#36241e",
+          "#624037",
+          "#8d5d4f",
+          "#b87a68",
+          "#e1a595",
+          "#eac1b6",
+          "#f4ddd7",
+          "#fbf4f2"
+        ]
+      },
+      "c2": {
+        "role": "secondary",
+        "displayName": "Dependencias y builds",
+        "canonical": "#f2d16b",
+        "tonalRamp": [
+          "#3c341b",
+          "#6d5e30",
+          "#9d8846",
+          "#ceb25b",
+          "#f5da89",
+          "#f8e6ae",
+          "#fbf1d3",
+          "#fefaf0"
+        ]
+      },
+      "c3": {
+        "role": "secondary",
+        "displayName": "Cachés y SDKs",
+        "canonical": "#c8a25a",
+        "tonalRamp": [
+          "#322816",
+          "#5a4928",
+          "#82693a",
+          "#aa8a4c",
+          "#d3b57b",
+          "#e1cca4",
+          "#eee3ce",
+          "#faf6ee"
+        ]
+      },
+      "c4": {
+        "role": "secondary",
+        "displayName": "Docker, VMs y CI",
+        "canonical": "#6bb5b0",
+        "tonalRamp": [
+          "#1b2d2c",
+          "#30514f",
+          "#467672",
+          "#5b9a96",
+          "#89c4c0",
+          "#aed6d4",
+          "#d3e9e7",
+          "#f0f8f7"
+        ]
+      },
+      "c5": {
+        "role": "secondary",
+        "displayName": "Video y media",
+        "canonical": "#a893cc",
+        "tonalRamp": [
+          "#2a2533",
+          "#4c425c",
+          "#6d6085",
+          "#8f7dad",
+          "#b9a9d6",
+          "#cfc4e3",
+          "#e5dff0",
+          "#f6f4fa"
+        ]
+      },
+      "c6": {
+        "role": "secondary",
+        "displayName": "Apps y sus datos",
+        "canonical": "#6e9ccf",
+        "tonalRamp": [
+          "#1c2734",
+          "#31465d",
+          "#486587",
+          "#5e85b0",
+          "#8bb0d9",
+          "#afc9e5",
+          "#d4e1f1",
+          "#f0f5fa"
+        ]
+      },
+      "c7": {
+        "role": "secondary",
+        "displayName": "Documentos, descargas y backups",
+        "canonical": "#dd7461",
+        "tonalRamp": [
+          "#371d18",
+          "#63342c",
+          "#904b3f",
+          "#bc6352",
+          "#e49081",
+          "#ecb3a8",
+          "#f5d5d0",
+          "#fcf1ef"
+        ]
+      },
+      "c8": {
+        "role": "secondary",
+        "displayName": "Sistema y otros",
+        "canonical": "#aeb4aa",
+        "tonalRamp": [
+          "#2c2d2a",
+          "#4e514c",
+          "#71756e",
+          "#949990",
+          "#bec3bb",
+          "#d2d6d0",
+          "#e7e8e6",
+          "#f7f8f6"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Papel nocturno",
+        "canonical": "#111a21",
+        "tonalRamp": [
+          "#040608",
+          "#080c0f",
+          "#0b1115",
+          "#0e161c",
+          "#41484d",
+          "#7c8185",
+          "#b8babc",
+          "#e7e8e9"
+        ]
+      },
+      "dark-sheet": {
+        "role": "neutral",
+        "displayName": "Hoja nocturna",
+        "canonical": "#17222b",
+        "tonalRamp": [
+          "#06080b",
+          "#0a0f13",
+          "#0f161c",
+          "#141d25",
+          "#454e55",
+          "#7f858a",
+          "#b9bdbf",
+          "#e8e9ea"
+        ]
+      },
+      "dark-sheet-2": {
+        "role": "neutral",
+        "displayName": "Hoja nocturna 2",
+        "canonical": "#1f2c36",
+        "tonalRamp": [
+          "#080b0e",
+          "#0e1418",
+          "#141d23",
+          "#1a252e",
+          "#4c565e",
+          "#848b90",
+          "#bcc0c3",
+          "#e9eaeb"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Línea fina nocturna",
+        "canonical": "#2c3a45",
+        "tonalRamp": [
+          "#0b0e11",
+          "#141a1f",
+          "#1d262d",
+          "#25313b",
+          "#56616a",
+          "#8b9399",
+          "#c0c4c7",
+          "#eaebec"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Papel como texto",
+        "canonical": "#e4e8e1",
+        "tonalRamp": [
+          "#393a38",
+          "#676865",
+          "#949792",
+          "#c2c5bf",
+          "#e9ede7",
+          "#f0f2ee",
+          "#f7f8f6",
+          "#fcfdfc"
+        ]
+      },
+      "dark-ink-2": {
+        "role": "neutral",
+        "displayName": "Tinta 2 nocturna",
+        "canonical": "#a3b0ba",
+        "tonalRamp": [
+          "#292c2e",
+          "#494f54",
+          "#6a7279",
+          "#8b969e",
+          "#b5c0c8",
+          "#ccd4d9",
+          "#e3e7ea",
+          "#f6f7f8"
+        ]
+      },
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Deslinde nocturno",
+        "canonical": "#4b5c68",
+        "tonalRamp": [
+          "#13171a",
+          "#22292f",
+          "#313c44",
+          "#404e58",
+          "#6f7d86",
+          "#9ca5ac",
+          "#c9ced2",
+          "#edeff0"
+        ]
+      },
+      "dark-head": {
+        "role": "neutral",
+        "displayName": "Cabecera nocturna",
+        "canonical": "#0b1217",
+        "tonalRamp": [
+          "#030406",
+          "#05080a",
+          "#070c0f",
+          "#090f14",
+          "#3c4145",
+          "#797d7f",
+          "#b6b8b9",
+          "#e7e7e8"
+        ]
+      },
+      "dark-focus": {
+        "role": "neutral",
+        "displayName": "Foco nocturno",
+        "canonical": "#6f9fd6",
+        "tonalRamp": [
+          "#1c2836",
+          "#324860",
+          "#48678b",
+          "#5e87b6",
+          "#8cb2de",
+          "#b0cae8",
+          "#d4e2f3",
+          "#f1f5fb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Cifra de cabecera",
+        "purpose": "Espacio libre; 32px en móvil."
+      },
+      "headline": {
+        "displayName": "Total",
+        "purpose": "Para liberar / Liberado."
+      },
+      "title": {
+        "displayName": "Encabezado de panel",
+        "purpose": "Título del panel sobre tinta llena, mayúsculas."
+      },
+      "body": {
+        "displayName": "Texto",
+        "purpose": "Nombres y explicaciones."
+      },
+      "label": {
+        "displayName": "Columna",
+        "purpose": "Encabezados de tabla en mayúsculas."
+      },
+      "figure": {
+        "displayName": "Cota",
+        "purpose": "Tamaños, rutas y comandos en mono tabular."
+      }
+    },
+    "shadows": [],
+    "patterns": [
+      {
+        "name": "hatch",
+        "value": "repeating-linear-gradient(135deg, var(--hatch) 0 2px, var(--hatch-bg) 2px 7px)",
+        "purpose": "Solo lo aprobado para liberar. --hatch-bg es papel en los dos temas."
+      },
+      {
+        "name": "marked-row",
+        "value": "color-mix(in srgb, var(--ink) 7%, var(--sheet))",
+        "purpose": "Fondo de fila marcada."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--focus); outline-offset: 2px",
+        "purpose": "Foco de teclado en todo control."
+      }
+    ],
+    "motion": [
+      {
+        "name": "draw",
+        "value": "clip-path inset(0 100% 0 0) → inset(0); .22s cubic-bezier(.16,1,.3,1)",
+        "purpose": "El rayado se dibuja al aprobar un lote; nulo con prefers-reduced-motion."
+      },
+      {
+        "name": "button-bg",
+        "value": "background .15s",
+        "purpose": "Hover de botones."
+      },
+      {
+        "name": "skeleton",
+        "value": "background-position 1.4s linear infinite",
+        "purpose": "Carga; nulo con prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-side",
+        "value": "1180px"
+      },
+      {
+        "name": "single-column",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón base",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Acción secundaria sobre hoja: Mover a la Papelera, Marcar, Volver.",
+      "html": "<button class=\"ds-btn\">Mover a la Papelera</button>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-btn{font:600 13px/1 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:5px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .15s} .ds-btn:hover:not(:disabled){background:var(--sheet-2)} .ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px} .ds-btn:disabled{opacity:.5;cursor:default} "
+    },
+    {
+      "name": "Botón de tinta",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "La acción que avanza: Revisar y borrar…, Listo.",
+      "html": "<button class=\"ds-btn ds-ink\">Revisar y borrar…</button>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-btn{font:600 13px/1 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:5px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .15s} .ds-btn:hover:not(:disabled){background:var(--sheet-2)} .ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px} .ds-btn:disabled{opacity:.5;cursor:default} .ds-ink{background:var(--ink);color:var(--paper);border-color:var(--ink);padding:11px 18px} .ds-ink:hover:not(:disabled){background:var(--ink-2)}"
+    },
+    {
+      "name": "Botón de peligro",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Solo Borrar definitivo; el segundo toque confirma.",
+      "html": "<button class=\"ds-btn ds-danger\">Borrar definitivo</button>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-btn{font:600 13px/1 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:5px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .15s} .ds-btn:hover:not(:disabled){background:var(--sheet-2)} .ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px} .ds-btn:disabled{opacity:.5;cursor:default} .ds-danger{background:var(--crit);color:#fff;border-color:var(--crit);padding:11px 18px} .ds-danger:hover:not(:disabled){background:color-mix(in srgb,var(--crit) 85%,#000)}"
+    },
+    {
+      "name": "Píldora de nivel",
+      "kind": "chip",
+      "refersTo": "level-chip-crit",
+      "description": "Nivel del disco junto al espacio libre en la cabecera.",
+      "html": "<span class=\"ds-chip ds-crit\">Crítico</span> <span class=\"ds-chip ds-warn\">Aviso</span>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-chip{font:700 12px/1 -apple-system,sans-serif;padding:4px 10px;border-radius:99px;display:inline-block} .ds-crit{background:var(--crit);color:#fff} .ds-warn{background:var(--warn);color:#1d2b36}"
+    },
+    {
+      "name": "Panel con encabezado de tinta",
+      "kind": "card",
+      "refersTo": "panel-header",
+      "description": "Contenedor de la columna lateral y de la parte de abajo.",
+      "html": "<section class=\"ds-panel\"><h2>Lotes a liberar <span>2</span></h2><div class=\"ds-li\"><b>Caché de uv</b><span>4,3 GB</span></div></section>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-panel{background:var(--sheet);border:1px solid var(--rule);width:300px;color:var(--ink);font:13.5px/1.45 -apple-system,sans-serif} .ds-panel h2{margin:0;font-size:12px;text-transform:uppercase;letter-spacing:.07em;padding:9px 12px;background:var(--head);color:var(--on-head);display:flex;justify-content:space-between} .ds-panel h2 span{font-family:var(--mono);letter-spacing:0} .ds-li{display:flex;justify-content:space-between;padding:9px 12px} .ds-li span{font:600 12px var(--mono)}"
+    },
+    {
+      "name": "Fila de la tabla",
+      "kind": "custom",
+      "refersTo": "table-row",
+      "description": "Fila marcable con casilla, nombre, tamaño mono y proporción en la tinta de su categoría.",
+      "html": "<table class=\"ds-t\"><tr><td><input type=\"checkbox\" aria-label=\"Marcar api\"></td><td>api</td><td class=\"sz\">3,4 GB</td><td><div class=\"pb\" style=\"width:60%;background:var(--c1)\"></div></td></tr><tr class=\"on\"><td><input type=\"checkbox\" checked aria-label=\"Desmarcar utec\"></td><td><span class=\"ds-n\">1</span> utec-blackboard</td><td class=\"sz\">7,1 GB</td><td><div class=\"pb ds-hatch\" style=\"width:100%\"></div></td></tr></table>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#1d2b36;color:#eef0ea;font:700 11px/1 var(--mono)} .ds-hatch{background:repeating-linear-gradient(135deg,var(--hatch) 0 2px,var(--hatch-bg) 2px 7px)} .ds-t{border-collapse:collapse;width:380px;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);font:13.5px -apple-system,sans-serif} .ds-t td{padding:0 8px;height:36px;border-bottom:1px solid var(--line)} .ds-t tr:hover td{background:var(--sheet-2)} .ds-t tr.on td{background:color-mix(in srgb,var(--ink) 7%,var(--sheet))} .ds-t input{accent-color:var(--ink);width:15px;height:15px} .ds-t input:focus-visible{outline:2px solid var(--focus);outline-offset:2px} .ds-t .sz{font:12px var(--mono);text-align:right} .ds-t .pb{height:8px;border:1px solid var(--rule)}"
+    },
+    {
+      "name": "Marcas de no marcable",
+      "kind": "custom",
+      "refersTo": "table-row",
+      "description": "Candado = protegido, entrar = carpeta base; reemplazan la casilla con su leyenda.",
+      "html": "<p class=\"ds-why\"><span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"10\" height=\"7\" rx=\"1\"/><path d=\"M5.5 7V5a2.5 2.5 0 0 1 5 0v2\"/></svg> protegido</span><span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 2.75v6a1.5 1.5 0 0 0 1.5 1.5h7 M10 7.75l2.5 2.5-2.5 2.5\"/></svg> carpeta base: entrá y marcá lo de adentro</span></p>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-why{margin:0;padding:7px 8px;display:flex;flex-wrap:wrap;gap:4px 16px;font:12px -apple-system,sans-serif;color:var(--ink-2);background:var(--sheet);border-bottom:1px solid var(--rule)} .ds-why span{display:inline-flex;align-items:center;gap:6px}"
+    },
+    {
+      "name": "Lote del mapa",
+      "kind": "custom",
+      "refersTo": "lot-label-onpaper",
+      "description": "Lote en su tinta de zonificación; aprobado se raya y rotula sobre papel con número de lote.",
+      "html": "<div class=\"ds-map\"><div class=\"ds-lot\" style=\"background:var(--c1);width:150px\">api<em>3,4 GB</em></div><div class=\"ds-lot ds-hatch\" style=\"width:170px\"><span class=\"lab\"><span class=\"ds-n\">1</span> utec-blackboard<em>7,1 GB</em></span></div></div>",
+      "css": ":host{--paper:#eef0ea;--sheet:#f7f8f4;--sheet-2:#e3e6dd;--line:#c9cec4;--ink:#1d2b36;--ink-2:#4f5d67;--rule:#1d2b36;--head:#1d2b36;--on-head:#eef0ea;--on-head-2:#a9b8c2;--crit:#c62d1f;--warn:#f2d16b;--good:#2e7d32;--focus:#2f6aa8;--hatch:#1d2b36;--hatch-bg:rgba(238,240,234,.92);--c0:#7fb069;--c1:#d98f7a;--c2:#f2d16b;--c3:#c8a25a;--c4:#6bb5b0;--c5:#a893cc;--c6:#6e9ccf;--c7:#dd7461;--c8:#aeb4aa;--mono:ui-monospace,\"SF Mono\",SFMono-Regular,Menlo,monospace} .ds-n{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#1d2b36;color:#eef0ea;font:700 11px/1 var(--mono)} .ds-hatch{background:repeating-linear-gradient(135deg,var(--hatch) 0 2px,var(--hatch-bg) 2px 7px)} .ds-map{display:flex;border:1px solid var(--rule);height:120px;font:600 12px/1.3 -apple-system,sans-serif} .ds-lot{border:1px solid var(--rule);margin:-1px 0 0 -1px;padding:6px 7px;color:#1d2b36;cursor:pointer} .ds-lot:hover{outline:2px solid var(--rule);outline-offset:-3px} .ds-lot em{display:block;font:400 11px var(--mono);font-style:normal} .ds-lot .lab{display:inline-block;background:#eef0ea;color:#1d2b36;padding:2px 5px;border:1px solid #1d2b36}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Plano catastral",
+    "overview": "**Creative North Star: \"Plano catastral\"**\n\nEl disco se lee como un plano de agrimensura: cada carpeta es un lote cuya superficie es su tamaño, cada categoría tiene su tinta de zonificación, y lo que el dueño aprueba liberar se raya en diagonal y recibe un número de lote. El papel es claro y apagado (de noche, tinta profunda con el papel como texto); los deslindes son líneas de tinta de 1 px; la cabecera y los encabezados de tarjeta son bloques de tinta llena. Todo lo que es medida (cifras, rutas, cotas, tamaños) va en monoespaciada con cifras tabulares.\n\nLa densidad es de instrumento: tabla, mapa y columna de lotes conviven en una sola pantalla de 1440 px, con filas de 36 px y paneles sin aire decorativo. El sistema no persuade: muestra lo medido y deja que el dueño marque. Nada aparece marcado de entrada; el rayado existe solo donde hubo una aprobación explícita.\n\nRechazos confirmados por la dirección: la utilidad oscura con gráfico solar y un botón azul de «limpiar todo», y cualquier elemento pre-marcado.",
+    "keyCharacteristics": [
+      "Papel de agrimensura y tinta de deslinde (#1d2b36) en bordes de 1 px.",
+      "Nueve tintas de zonificación contenidas, una por categoría, siempre en el mismo orden de índice.",
+      "Rayado diagonal más número de lote en círculo, reservados a lo aprobado, idénticos en mapa, tabla y lista.",
+      "Cifras, rutas y cotas en ui-monospace tabular; el texto corrido en la fuente del sistema.",
+      "Plano: sin sombras, profundidad por tinta llena contra papel."
+    ],
+    "rules": [
+      {
+        "name": "La Regla del Rayado Reservado",
+        "body": "El rayado diagonal (`repeating-linear-gradient(135deg, tinta 0 2px, papel 2px 7px)`) y el número de lote en círculo significan «aprobado para liberar» y nada más. Nunca como textura, fondo ni decoración.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla del Papel Fijo",
+        "body": "Sobre un lote rayado, las etiquetas van sobre papel #eef0ea con tinta #1d2b36 y borde de tinta en los dos temas: el rayado se lee igual de día que de noche.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla de una Tinta por Categoría",
+        "body": "El índice `cN` es el nombre de la categoría. Nunca reasignar un color a otra categoría ni usar una tinta de zonificación para un estado.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla de la Cota",
+        "body": "Todo número, ruta, comando o fecha va en `--mono` tabular. Si se mide, es mono.",
+        "section": "typography"
+      },
+      {
+        "name": "La Regla del Deslinde",
+        "body": "Las superficies se separan con línea de tinta de 1 px, nunca con sombra difusa. Un cierre de total usa una línea de 2 px.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do separar toda superficie con borde de tinta de 1 px y esquina viva.",
+      "Do usar el rayado diagonal y el número de lote en círculo solo sobre lo aprobado, igual en mapa, tabla y lista.",
+      "Do poner cifras, rutas, comandos y fechas en `--mono` con cifras tabulares.",
+      "Do colorear por categoría con `c0`–`c8` en su índice fijo y verificar 4,5:1 de la etiqueta de tinta sobre cada tinta.",
+      "Do mostrar una marca dibujada (candado, entrar, raya) donde no se puede marcar, con su leyenda.",
+      "Do dibujar los iconos como SVG de 16 px con trazo de 1.5 px."
+    ],
+    "donts": [
+      "Don't pre-marcar nada ni ofrecer un «limpiar todo»: lo que se borra es solo lo aprobado ítem por ítem.",
+      "Don't usar el rayado como textura o fondo decorativo.",
+      "Don't usar sombras difusas ni radios grandes en contenedores; las únicas formas redondas son el número de lote y la píldora de nivel.",
+      "Don't reasignar una tinta de zonificación a otra categoría ni a un estado.",
+      "Don't usar `.chip` para etiquetas de lote: `.chip` es la píldora de nivel de la cabecera; sobre papel va `.onpaper`."
+    ]
+  }
+}

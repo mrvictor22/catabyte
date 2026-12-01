@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>io.github.mrvictor22.catabyte</string>
+    <key>CFBundleName</key><string>Catabyte</string>
+    <key>CFBundleDisplayName</key><string>Catabyte</string>
+    <key>CFBundleExecutable</key><string>Catabyte</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.2.0</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Catabyte mide cuánto ocupa tu Escritorio. No lee el contenido de los archivos ni borra nada.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Catabyte mide cuánto ocupa Documentos. No lee el contenido de los archivos ni borra nada.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Catabyte mide cuánto ocupa Descargas. No lee el contenido de los archivos ni borra nada.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>Catabyte mide cuánto ocupan los discos externos. No lee el contenido de los archivos ni borra nada.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>Catabyte mide cuánto ocupan los discos de red. No lee el contenido de los archivos ni borra nada.</string>
+</dict>
+</plist>
